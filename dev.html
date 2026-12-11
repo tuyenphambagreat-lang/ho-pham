@@ -920,11 +920,11 @@ canvas.addEventListener('mousemove', (e) => {
     const hasFinePointer = window.matchMedia('(pointer: fine)').matches;
 
     if (isOverBranchBtn && hasFinePointer) {
-        canvas.style.cursor = 'pointer';
-        tooltip.style.display = 'block';
-        tooltip.style.left = `${e.clientX}px`;
-        tooltip.style.top = `${e.clientY}px`;
-        tooltip.innerHTML = `🌿 Click để xem cô đọng nhánh này`;
+        <!-- canvas.style.cursor = 'pointer'; -->
+        <!-- tooltip.style.display = 'block'; -->
+        <!-- tooltip.style.left = `${e.clientX}px`; -->
+        <!-- tooltip.style.top = `${e.clientY}px`; -->
+        <!-- tooltip.innerHTML = `🌿 Click để xem cô đọng nhánh này`; -->
     } else if (hoveredNode && hasFinePointer) {
         canvas.style.cursor = 'pointer';
         tooltip.style.display = 'block';
